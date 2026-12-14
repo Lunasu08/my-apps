@@ -1,0 +1,6 @@
+{
+  "name": "Гэрийн Баатар",
+  "description": "6–12 настай хүүхэд болон эцэг эх хамт ашиглах гэрийн даалгавар, урамшуулал, хуримтлалын веб апп.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
